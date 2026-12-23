@@ -62,7 +62,7 @@ export default function Menu({ theme, onToggleTheme }) {
         <div className="menu-top">
           <div className="menu-top__brand">
           <span className="brand__mark brand__mark--logo">
-            <img src="/assets/brand-hero.jpg" alt="Logo Carré VIP" className="brand__logo-img" />
+            <img src="/logo.png" alt="Logo Carré VIP" className="brand__logo-img" />
           </span>
             <div>
               <p className="menu-top__name">CARRÉ VIP</p>
